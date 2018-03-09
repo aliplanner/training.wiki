@@ -100,6 +100,26 @@
 
 ![](https://github.com/aliplanner/training/blob/master/images/phrases_with_entities.png)
 
+## Let’s add a follow up intent
+
+24. Let’s make sure that following values are visible in “Action and parameters” section:
+25. Click on required and add the following prompts:
+* Is it an online sell or in person?
+* Are you selling in person or online?
+
+![](https://github.com/aliplanner/training/blob/master/images/add_actions_2.png)
+
+26. Now let’s add a few responses:
+* Alright you are selling $sell_method, now it is best to have an estimate about the value of your car. Have you done your homework and have the value of the car at hand?
+* Sure, $sell_method it is. Let's continue by determining the value of your car. Have you asked around how much your car is worth?
+* $sell_method, to continue we would need to know how much your car is worth. Do you know about the value of your car?
+27. Please save the intent and let’s test it on Google Assistant
+
+
+
+
+
+
 
 
 
