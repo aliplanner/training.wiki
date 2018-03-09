@@ -241,12 +241,14 @@
 
 43. Create a new entity and name it: advertisement_type
 44. Click on the 3 vertical dots and select “Switch to raw mode” and paste the block below under the CSV tab:
-`
+```
 "facebook", "facebook", "facebook ads", "facebook advertisement", "Instagram", "Instagram and facebook", "social media”
 "craigslist", "craigslist”
 "autotrader", "autotrader", "autotrader.com", "auto trader dot com”
 "multiple", "multiple", "facebook and autotrader.com", "all three", "all of them", "all", "autotrader and social media"
-`
+
+```
+
 
 
 
