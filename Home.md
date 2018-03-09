@@ -254,6 +254,32 @@
 "car_make","Alfa Romeo","Aston Martin","Audi","Bentley","Benz","BMW","Bugatti","Cadillac","Chevrolet","Chrysler","Citroen","Corvette","DAF","Dacia","Daewoo","Daihatsu","Datsun","De Lorean","Dino","Dodge","Farboud","Ferrari","Fiat","Ford","Honda","Hummer","Hyundai","Jaguar","Jeep","KIA","Koenigsegg","Lada","Lamborghini","Lancia","Land Rover","Lexus","Ligier","Lincoln","Lotus","Martini","Maserati","Maybach","Mazda","McLaren","Mercedes","Mercedes Benz","Mini","Mitsubishi","Nissan","Noble","Opel","Peugeot","Pontiac","Porsche","Renault","Rolls Royce","Rover","Saab","Seat","Skoda","Smart","Spyker","Subaru","Suzuki","Toyota","Vauxhall","Volkswagen","Volvo"
 ```
 
+47. Create a new intent (not a follow up) and call it “Car make”
+48. Add the following training phrases:
+* Benz
+* An old BMW
+* I am driving a Jeep
+* It is a Toyota
+
+![](https://github.com/aliplanner/training/blob/master/images/car_make_phrases.png)
+
+49. Make the parameter required and enter the following prompt messages:
+* To proceed I would need to know the make of your car, what is it again please?
+* To determine market value of your car I need to know its make. What is the make of your car if you would like to proceed? 
+
+![](https://github.com/aliplanner/training/blob/master/images/car_make_prompts.png)
+
+50. Finally, let’s add couple of responses: 
+* $car_make.original is a great car, the fair market value for your car is around 000, time for placing ads online. I can help you with advertising on Facebook, craigslist and on autotrader.com. You can skip this step, or choose one or more items. How do you want to proceed?
+* oh, $car_make.original is my favorite car, your car is worth  000, now it is time for advertisement. I can help you with advertising on Facebook, craigslist and on autotrader.com. So what do you think?
+
+51. Please save and let’s create the last entity, we are almost there
+
+
+
+
+
+
 
 
 
