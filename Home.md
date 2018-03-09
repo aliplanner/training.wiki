@@ -205,7 +205,7 @@
 
 39. Please type the block below after line number 207:
 
-`'input.know_car_value': () => {`
+`'input.know_car_value': () => {`\n
         `let know_car_value = parameters.know_car_value;`
         `console.log("does the user know the price of the car = " + know_car_value);`
         `if (know_car_value == "no") {`
