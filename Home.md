@@ -56,5 +56,52 @@
 
 ![](https://github.com/aliplanner/training/blob/master/images/simulator.png)
 
+## Good Job
+14. Congratulations
+* We just created our first agent
+* Added an intent with a few training phrases
+* And tested it on Google Assistant! 
+
+![](https://github.com/aliplanner/training/blob/master/images/good_job.png)
+
+## How to extract information
+15. What are entities and NER
+16. Any important data you want to get from a user's request, will have a corresponding entity
+17. Click on create entity
+18. Call it “sell_method”
+
+![](https://github.com/aliplanner/training/blob/master/images/create_entities.png)
+
+19. Let’s create the following values and synonyms:
+* Online : online, via internet, through the internet, through web, web, internet, digitally.
+* In person: offline, old school, face 2 face, face to face.
+20.  Click on “Allow automated expansion and Save.
+
+![](https://github.com/aliplanner/training/blob/master/images/entity_variations.png)
+
+## Let’s add a follow up intent
+21. Click on create new intent and check on the follow up intent and select ”Custom”
+
+![](https://github.com/aliplanner/training/blob/master/images/create_follow_up_intent.png)
+
+22. Let’s call this intent: “online or in person”.
+23. Let’s add the following phrases:
+
+* In person
+* Online
+* Face 2 face
+* I prefer to do it face to face
+* I am old school
+* I like to do it in the old school way
+* Via web
+* Through the internet
+* It will be digitally
+* I am selling in person
+
+![](https://github.com/aliplanner/training/blob/master/images/phrases_with_entities.png)
+
+
+
+
 
 
