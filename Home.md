@@ -205,15 +205,15 @@
 
 39. Please type the block below after line number 207:
 
-`'input.know_car_value': () => {\n
-        let know_car_value = parameters.know_car_value;\n
-        console.log("does the user know the price of the car = " + know_car_value);\n
-        if (know_car_value == "no") {\n
-                sendResponse("I would be glad to help you find the fair market value for you car. There are three resources that I can suggest, Kelley Blue Book, NADA Guides, and Autotrader.com. Let's try Kelley Blue Book for today. What is the make of you car?");\n
-        } else {\n
-                sendResponse("One item checked, let's move on to advertisement. I can help you with advertising on Facebook, craigslist and on autotrader.com. So what do you think?");\n
-        }\n
-},`
+`'input.know_car_value': () => {`
+        `let know_car_value = parameters.know_car_value;`
+        `console.log("does the user know the price of the car = " + know_car_value);`
+        `if (know_car_value == "no") {`
+                `sendResponse("I would be glad to help you find the fair market value for you car. There are three resources that I can suggest, Kelley Blue Book, NADA Guides, and Autotrader.com. Let's try Kelley Blue Book for today. What is the make of you car?");`
+        `} else {`
+                `sendResponse("One item checked, let's move on to advertisement. I can help you with advertising on Facebook, craigslist and on autotrader.com. So what do you think?");`
+        `}`
+`},`
 
 
 
