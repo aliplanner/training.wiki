@@ -139,6 +139,65 @@
 
 31. Make sure “Allow automated expansion” is checked. 
 
+## Create another follow up intent
+32. Now let’s create a follow up intent, click on follow up intent link, select custom, and let’s call this step “do you know the value”. 
+
+![](https://github.com/aliplanner/training/blob/master/images/know_value_intent_follow_up.png)
+
+33. Enter the following training examples. In case some values are not highlighted, please remove them, we will later go back to the entities section to add them there, and will return to renter them
+* I would like to know if you can do it
+* I have it covered
+* It is covered
+* Yes
+* Yep
+* Sure
+* of course
+* I got it
+* I am covered
+* I have done my homework
+* I know the value
+* I know
+* I have done my research
+* Yeah
+* I am good
+* Aha
+* No
+* Nope
+* Nah
+* I am not sure
+* I am not sure how to do it
+* how can I do it
+* I need help with that
+* Negative
+* I forgot to do it
+* I have to do it
+* show me how to do it
+* can you help with that
+* can you do it for me
+* please help me
+* find the price for me
+* you do it
+* can you do it on my behalf
+* can you do it
+* No I have not done that
+* I have not done it
+* Have not done it
+* Have not done that
+
+![](https://github.com/aliplanner/training/blob/master/images/know_value_phrases.png)
+
+34. Go to “Action and Parameters” click on “Required” and then click on the prompt column and type the following two prompts:
+* Please let me know if you know how much your car is worth?
+* Please let me repeat, do you know the price of your car?
+
+![](https://github.com/aliplanner/training/blob/master/images/know_value_action.png)
+
+35. Go to fulfillment and enable webhook call for this intent.
+36. Save and time to create a fulfillment.
+
+![](https://github.com/aliplanner/training/blob/master/images/know_value_fulfillment.png)
+
+## Let’s create our first fulfillment
 
 
 
