@@ -291,6 +291,25 @@
 
 ![](https://github.com/aliplanner/training/blob/master/images/ad_type_actions.png)
 
+55. Please click on fulfillment and add the following lines of code to your inline editor at line 219:
+
+```
+'input.advertisement_type': () => {
+ 	let ad_type = parameters.advertisement_type;
+	let final_msg = "Please note that cold, hard cash is the easiest way to collect payment for a used car. The buyer might request a receipt for the cash.";        
+	final_msg += " If you provide a bill of sale, this will serve as a receipt. When cars are sold for amounts over $2,000, a cashier's check is recommended.";        
+	final_msg += " Thanks for using the system, it was great serving you today.";                	
+	if (ad_type == "craigslist" || ad_type == "facebook" || ad_type == "autotrader") {
+            let res_msg = "Perfect, I will create an ad for you and after your review and approval I will place it on " + ad_type + ".";
+            res_msg += " " + final_msg;            
+	    sendResponse(res_msg);        
+	} else {
+               sendResponse(final_msg);
+	}
+}, 
+```
+
+
 
 
 
