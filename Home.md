@@ -48,3 +48,13 @@
 * “Sure, I can help you with that. I will walk you through all the steps you need to take and things to know to sell your car to a private buyer in state of California. Are you selling online or in person?”
 * “Absolutely, I will show how to sell your car to a private buyer in California, I will walk you through the steps and will provide you with all the information you need to know. Are you planning to sell it online or in person?”
 
+11. Click on save and lets test the intent 
+12. Click on “See how it works in Google Assistant”
+13. Let’s test this on Google Home Assistant (AoG).
+* Enter or say: “Talk to my test app”
+* Let’s try one of the phrases we created
+
+![](https://github.com/aliplanner/training/blob/master/images/simulator.png)
+
+
+
