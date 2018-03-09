@@ -115,6 +115,33 @@
 * $sell_method, to continue we would need to know how much your car is worth. Do you know about the value of your car?
 27. Please save the intent and let’s test it on Google Assistant
 
+## Let’s test the follow up intent
+28. Let’s test this on Google Home Assistant (AoG).
+* Enter or say: “Talk to my test app”
+* Enter or say: “I am selling my car”
+* Enter or say: “online” or “in person”
+
+![](https://github.com/aliplanner/training/blob/master/images/simulator_intent_sell_methond.png)
+
+## You are awesome
+29. Congratulations
+* We just created a follow up intent
+* Created custom entities
+* Extracted the custom entities
+* And tested it on Google Assistant!
+
+![](https://github.com/aliplanner/training/blob/master/images/you_are_awesome.png)
+
+## Let’s create another entity
+30. Name it “know_car_value”. Let’s add the following variations:
+* Yes: yes, yep, sure, of course, I got it, I am covered, I have done my homework, I know the value, I know, I have done my research, yeah, I am good, aha.
+* No: no, nope, nah, I am not sure, I am not sure how to do it, how can I do it, I need help with that, negative, I forgot to do it, I have to do it, show me how to do it, can you help with that, can you do it for me, please help me, find the price for me, you do it, can you do it on my behalf, can you do it
+
+31. Make sure “Allow automated expansion” is checked. 
+
+
+
+
 
 
 
