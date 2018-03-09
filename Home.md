@@ -34,17 +34,17 @@
 7. Name it “how to sell my car” and click on save. 
 8. clicking on “Add Training Phrases”. 
 9. Sample training phrases:
-9.1. I need some assistance to sell my car
-9.2. I am not sure how to sell my used car
-9.3. What is the easiest way to sell my car 
-9.4. Show me how to sell my car
-9.5. I am selling my car
-9.6. I want to sell my used car
-9.7. I need help with selling my car
+* I need some assistance to sell my car
+* I am not sure how to sell my used car
+* What is the easiest way to sell my car 
+* Show me how to sell my car
+* I am selling my car
+* I want to sell my used car
+* I need help with selling my car
 
 ![](https://github.com/aliplanner/training/blob/master/images/add_intent_phrases.png)
 
 10. Now let’s add a response to this Intent. Click on “Add Response” link. For now we can add two sample responses for this step
-10.1. “Sure, I can help you with that. I will walk you through all the steps you need to take and things to know to sell your car to a private buyer in state of California. Are you selling online or in person?”
-10.2. “Absolutely, I will show how to sell your car to a private buyer in California, I will walk you through the steps and will provide you with all the information you need to know. Are you planning to sell it online or in person?”
+* “Sure, I can help you with that. I will walk you through all the steps you need to take and things to know to sell your car to a private buyer in state of California. Are you selling online or in person?”
+* “Absolutely, I will show how to sell your car to a private buyer in California, I will walk you through the steps and will provide you with all the information you need to know. Are you planning to sell it online or in person?”
 
