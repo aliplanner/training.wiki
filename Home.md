@@ -18,6 +18,6 @@ Let’s create an agent
 1. Let’s start by logging into Dialogflow. https://dialogflow.com/ 
 2. Agents are best described as NLU modules.
 3. Click on the “CREATE AGENT”
-
+![](https://github.com/aliplanner/training/blob/master/images/let's%20create%20an%20agent.png)
 
 
