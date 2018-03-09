@@ -198,6 +198,26 @@
 ![](https://github.com/aliplanner/training/blob/master/images/know_value_fulfillment.png)
 
 ## Let’s create our first fulfillment
+37. Click on fulfillment. To keep things simple for this workshop we are using the inline editor today. I highly recommend that you try the Webhooks later at home. 
+38. Please enable the inline editor.
+
+![](https://github.com/aliplanner/training/blob/master/images/fulfillment_disabled.png)
+
+39. Please type the block below after line number 207:
+
+`'input.know_car_value': () => {
+        let know_car_value = parameters.know_car_value;
+        console.log("does the user know the price of the car = " + know_car_value);
+        if (know_car_value == "no") {
+                sendResponse("I would be glad to help you find the fair market value for you car. There are three resources that I can suggest, Kelley Blue Book, NADA Guides, and Autotrader.com. Let's try Kelley Blue Book for today. What is the make of you car?");
+        } else {
+                sendResponse("One item checked, let's move on to advertisement. I can help you with advertising on Facebook, craigslist and on autotrader.com. So what do you think?");
+        }    
+},`
+
+
+
+
 
 
 
