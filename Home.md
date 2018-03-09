@@ -254,6 +254,7 @@
 "car_make","Alfa Romeo","Aston Martin","Audi","Bentley","Benz","BMW","Bugatti","Cadillac","Chevrolet","Chrysler","Citroen","Corvette","DAF","Dacia","Daewoo","Daihatsu","Datsun","De Lorean","Dino","Dodge","Farboud","Ferrari","Fiat","Ford","Honda","Hummer","Hyundai","Jaguar","Jeep","KIA","Koenigsegg","Lada","Lamborghini","Lancia","Land Rover","Lexus","Ligier","Lincoln","Lotus","Martini","Maserati","Maybach","Mazda","McLaren","Mercedes","Mercedes Benz","Mini","Mitsubishi","Nissan","Noble","Opel","Peugeot","Pontiac","Porsche","Renault","Rolls Royce","Rover","Saab","Seat","Skoda","Smart","Spyker","Subaru","Suzuki","Toyota","Vauxhall","Volkswagen","Volvo"
 ```
 
+## Final stride, let’s create two more intents
 47. Create a new intent (not a follow up) and call it “Car make”
 48. Add the following training phrases:
 * Benz
@@ -308,6 +309,49 @@
 	}
 }, 
 ```
+
+## Final stride, creating the last intent
+56. Please click on create Intent, name it “how to collect payment” and add the following phrases:
+* How to handle payment
+* Is it ok to get a cashier’s check
+* Should I accept a personal check
+* Is it recommended to get a check
+* Should I take cash
+* How to collect money from the buyer
+
+57. Please add the following two responses:
+* Please note that cold, hard cash is the easiest way to collect payment for a used car. The buyer might request a receipt for the cash. If you provide a bill of sale, this will serve as a receipt. When cars are sold for amounts over ,000, a cashier's check is recommended.
+* Cash is king. When cars are sold for amounts over ,000, a cashier's check is recommended. Accepting a personal check is not advised. If the buyer insists, stipulate you will not hand over the title until the check clears. Do not agree to a payment plan. This is an automatic red flag.
+
+58. Please save. If you have noticed we are using some of the text we had entered earlier. 
+
+## Final stride, let’s deploy and test
+59. Please deploy and do the following in the simulator:
+* Say or type “Talk to my test app”
+* Say or type “Should I take cash”
+* Say or enter “help me sell my used car”
+* Say or enter “via the internet”
+* Say or enter “no can you help”
+* Say or enter “Ferrari”
+* Say or enter ”social media” 
+
+![](https://github.com/aliplanner/training/blob/master/images/simulator_know_value.png)
+
+## We are done
+60. You are unstoppable!
+* We just created two more entities
+* Added three new independent intents
+* Created another fulfillment
+* Deployed the code, and tested our first full fledged Chatbot
+
+![](https://github.com/aliplanner/training/blob/master/images/chatbot_superhero.png)
+
+
+
+
+
+
+
 
 
 
