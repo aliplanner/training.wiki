@@ -275,6 +275,27 @@
 
 51. Please save and let’s create the last entity, we are almost there
 
+52. let’s call it “advertisement type”. Please add the following training phrases for this intent:
+* Craigslist is a no brainer
+* I guess autotrader.com works better
+* I like ads on instagram
+* I prefer to place ads on facebook
+* I would like to advertise on social media
+* All three
+* facebook
+
+![](https://github.com/aliplanner/training/blob/master/images/ad_type_phrases.png)
+
+53. Name of the action is “input.advertisement_type” and the parameter is not mandatory
+54. Skip responses and activate “enable webhook call for this intent”.
+
+![](https://github.com/aliplanner/training/blob/master/images/ad_type_actions.png)
+
+
+
+
+
+
 
 
 
