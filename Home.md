@@ -217,6 +217,31 @@
 },
 ```
 
+40. Now let’s deploy
+
+![](https://github.com/aliplanner/training/blob/master/images/fulfillment_know_value_code.png)
+
+41. let’s test this in the simulator.
+* Say or type “Talk to my test app”
+* Say or enter “help me sell my used car”
+* Say or enter “via the internet”
+* Say or enter “No Can you help” OR Say or enter “I got it”
+
+![](https://github.com/aliplanner/training/blob/master/images/simulator_know_value.png)
+
+## You Rock!
+42. Congratulations
+* We just created a fulfillment
+* Created an if else block
+* And tested our Dialog on Google Assistant! 
+
+![](https://github.com/aliplanner/training/blob/master/images/you_rock.png)
+
+## Final stride, let’s create two more entities
+
+
+
+
 
 
 
